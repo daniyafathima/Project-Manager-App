@@ -130,12 +130,7 @@ Project_Management_Tool/
 
 ## Clone the Repository
 
-```bash
-git clone https://github.com/ShryCreates/HorizonTechX_Project-Management-Tool.git
-```
 
-```bash
-cd HorizonTechX_Project-Management-Tool
 ```
 
 ---
